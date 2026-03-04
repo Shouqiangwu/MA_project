@@ -1,0 +1,44 @@
+{
+  "dataset": "CIFAR10",
+  "baseline_random_guess": 0.1,
+  "upper": {
+    "mobilenetv2": 0.8553,
+    "resnet18": 0.8886,
+    "vit_tiny": 0.5947
+  },
+  "runs": [
+    {
+      "model": "mobilenetv2",
+      "best_test_acc": 0.8553,
+      "best_epoch": 194,
+      "seed": 0,
+      "epochs": 200,
+      "batch_size": 128,
+      "lr": 0.1,
+      "weight_decay": 0.0005,
+      "momentum": 0.9
+    },
+    {
+      "model": "resnet18",
+      "best_test_acc": 0.8886,
+      "best_epoch": 192,
+      "seed": 0,
+      "epochs": 200,
+      "batch_size": 128,
+      "lr": 0.1,
+      "weight_decay": 0.0005,
+      "momentum": 0.9
+    },
+    {
+      "model": "vit_tiny",
+      "best_test_acc": 0.5947,
+      "best_epoch": 198,
+      "seed": 0,
+      "epochs": 200,
+      "batch_size": 128,
+      "lr": 0.1,
+      "weight_decay": 0.0005,
+      "momentum": 0.9
+    }
+  ]
+}

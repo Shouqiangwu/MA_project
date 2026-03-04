@@ -1,0 +1,9 @@
+data/
+.idea/
+__pycache__/
+*.pt
+*.pth
+log/
+*.png
+*.pdf
+stylegan2-ada-pytorch/
